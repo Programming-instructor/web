@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color: #f4f4f4;
+    color: #bb0b0b;
+    /* main content container */
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+main{
+    min-width: 1300px;
+    /* background-color: #fff; */
+}
+@media screen and (max-width: 1300px) {
+    main{
+        min-width: 90%;
+    }    
+}
